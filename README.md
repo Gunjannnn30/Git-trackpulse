@@ -2,6 +2,8 @@
 
 **TrackPulse** is an original, local-first GitHub analytics, audience diffing, and repository telemetry platform built with **Next.js 15**, **React 19**, **TypeScript**, **Tailwind CSS v4**, and **Recharts**.
 
+**Live App:** [https://git-trackpulse.vercel.app](https://git-trackpulse.vercel.app) · **Live Demo:** [https://git-trackpulse.vercel.app/demo](https://git-trackpulse.vercel.app/demo)
+
 GitHub discards repository traffic after **14 days** and provides no event log for **who followed, unfollowed, or renamed their handle**. TrackPulse solves that by capturing timestamped snapshots, matching accounts by immutable numeric GitHub user ID, and merging daily traffic history indefinitely — with zero mandatory signup or external database required.
 
 ## Key Features
